@@ -1,43 +1,21 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+zhong;Java+Backend+%2F+AI+Application;Building+gateways+%26+agents" alt="Typing SVG" />
+# Hi, I'm zhong 👋
 
-**重庆邮电大学硕士在读 · 2027 届 · Java 后端 / AI 应用开发**
-
-</div>
-
-```yaml
-whoami:
-  role: Java Backend / AI Application Developer
-  education: M.S. @ CQUPT (2027)
-  experience: AI full-stack intern — intelligent bid generation, in production
-  interests: [Linux, Networking, Security, Agents]
-  currently: building gateways, agents, and things that don't fall over
-```
-
-### 🛠️ Featured
-
-| Project | What it is |
-|---|---|
-| [**ArgusGate**](https://github.com/pppp0027/ArgusGate) | Java API / LLM gateway — Netty entry, dynamic routing, Redis Lua rate limiting, circuit breaking, LLM routing & quota, with a Vue 3 console |
-| [**ZhiMesh**](https://github.com/pppp0027/ZhiMesh) | AI application platform — knowledge-base RAG, workflows, long-term memory, MCP integration |
-
-### ⚙️ Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,redis,postgres,docker,linux,vue,ts,git" alt="Tech stack" />
+Java 后端 / AI 应用开发 · 2027 届硕士
 
 </div>
 
-### 🌱 Currently exploring
+- 🎓 重庆邮电大学硕士在读，2027 届
+- 💼 做过 AI 全栈开发实习，参与的智能标书系统已在生产环境运行
+- 🔭 关注后端工程与大模型应用落地
 
-- Agent engineering — LangGraph, tool use, evaluation
-- Linux internals & network security (for fun, mostly)
-- Making AI-written code actually understandable to its author
-
-<div align="center">
-
-<sub>“First, make it work. Then, make it explainable.”</sub>
-
-</div>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
